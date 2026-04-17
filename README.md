@@ -30,15 +30,18 @@ Python package is named `ledom`. It was forked from Karpathy's
 
 | Artifact | Size | Link |
 |---|---|---|
-| LEDOM-2B (base) | 2B params | *<placeholder — coming soon>* |
-| LEDOM-7B (base) | 7B params | *<placeholder — coming soon>* |
+| LEDOM-2B (base) | 2B params | [Corning/LEDOM-2B](https://huggingface.co/Corning/LEDOM-2B) |
+| LEDOM-7B (preliminary, 348B tokens) | 7B params | [Corning/Reverse-Model-7B-348B](https://huggingface.co/Corning/Reverse-Model-7B-348B) |
 | LEDOM-2B-Math (SFT on OpenMathInstruct-2) | 2B params | *<placeholder — coming soon>* |
 | FLM-2B (matched baseline) | 2B params | *<placeholder — coming soon>* |
 | FLM-7B (matched baseline) | 7B params | *<placeholder — coming soon>* |
 | Pretraining data mix (435B tokens) | DCLM-Baseline + MAP-Neo math/code | *<placeholder — coming soon>* |
 
-> **Note**: fill in the Hugging Face Hub URLs for each checkpoint/dataset here
-> before public release.
+> **Note**: the LEDOM-2B and LEDOM-7B repos are currently private. The 7B
+> checkpoint above is a preliminary release (~348B training tokens) and is
+> being re-trained from scratch with the same recipe used for LEDOM-2B; the
+> updated checkpoint will replace it here. The remaining artifacts will be
+> filled in as they are uploaded.
 
 ## Core idea
 
@@ -177,12 +180,8 @@ $LEDOM_BASE_DIR/
 .
 ├── LICENSE
 ├── README.md
-├── PLAN.md                         # architecture / design rationale
-├── CHANGELOG.md                    # delta vs. upstream nanochat
 ├── pyproject.toml
 ├── uv.lock
-├── knowledge/                      # cached paper summary
-│   └── summary_ledom.md
 ├── ledom/                          # library code (shared by FLM & LEDOM)
 │   ├── checkpoint_manager.py
 │   ├── common.py                   # compute init, dtype, logging

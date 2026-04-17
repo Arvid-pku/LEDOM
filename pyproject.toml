@@ -27,6 +27,10 @@ dev = [
     "python-dotenv>=1.2.1",
     "transformers>=4.57.3",
 ]
+release = [
+    "huggingface_hub>=0.25.0",
+    "hf_xet>=0.1.4",
+]
 
 [tool.uv.sources]
 torch = [
