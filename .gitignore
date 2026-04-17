@@ -1,0 +1,20 @@
+.venv/
+__pycache__/
+*.pyc
+dev-ignore/
+report.md
+eval_bundle/
+
+# Secrets
+.env
+
+# Local setup
+CLAUDE.md
+wandb/
+.claude/
+.venv/
+docs/
+knowledge/
+CHANGELOG.md
+PLAN.md
+
