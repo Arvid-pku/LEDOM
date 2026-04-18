@@ -26,14 +26,13 @@ Python package is named `ledom`. It was forked from Karpathy's
 [nanochat](https://github.com/karpathy/nanochat) pretraining harness; see
 [CHANGELOG.md](CHANGELOG.md) for the exact diff.
 
-> **Looking for the Megatron setup used for the actual paper runs?**
-> The original pretraining code (Megatron-LM-NEO, used for the 2B and 7B runs
-> in the paper) is preserved on the
-> [`original_pretraining`](../../tree/original_pretraining) branch for
-> reproducibility. The configuration there reflects the compute we had at the
-> time and is **not optimized**; for new training / evaluation / extension
-> work we recommend the `main` branch (this branch), which is the curated,
-> single-node setup shipped alongside the paper release.
+### Branches
+
+| Branch | What's in it |
+|---|---|
+| [`main`](../../tree/main) *(this branch)* | Curated, single-node reference implementation of reverse pretraining and Reverse Reward. Recommended starting point. |
+| [`original_pretraining`](../../tree/original_pretraining) | Megatron-LM-NEO snapshot used for the actual 2B / 7B pretraining runs in the paper. Preserved verbatim for reproducibility; the configuration reflects the compute we had at the time and is not optimized — prefer `main` for new runs. |
+| [`reverse_reward`](../../tree/reverse_reward) | Original Reverse Reward inference code (Best-of-N + step-wise beam search) used to produce the math-reasoning results in the paper. Preserved verbatim for reproducibility; the `main` branch contains the cleaner reimplementation. |
 
 ## Released artifacts
 
