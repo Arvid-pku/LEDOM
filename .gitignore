@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.egg-info
+build/
+
+# results / large data (would be regenerated)
+outputs/
+latest_outputs/
+sample@end_outputs/
+*.jsonl
+!data/*.jsonl
+
+# env
+.venv/
+.env
+wandb/
+
+# editor / local
+.vscode/
+.idea/
+.history/
+
+# --- preserved locally, not part of the paper snapshot ---
+.claude/
+docs/
+knowledge/
+release_staging/
+CHANGELOG.md
+PLAN.md
+CLAUDE.md
